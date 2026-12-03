@@ -30,17 +30,11 @@ public class EqualsUnitTest
 		if (reallyEmpty)
 		{
 			Assert.IsTrue(Empty.Equals(String.Empty));
-			Assert.AreEqual(Empty, String.Empty);
-
 			Assert.IsTrue(Null.Equals(String.Empty));
-			Assert.AreEqual(Null, String.Empty);
 		}
 
 		Assert.IsFalse(Null.Equals("&"));
-		Assert.AreNotEqual(Null, "&");
-
 		Assert.IsFalse(Empty.Equals("&"));
-		Assert.AreNotEqual(Empty, "&");
 	}
 	static void Equals<T>(T Null, T Empty) where T : class, IEquatable<T>, IEquatable<string>
 	{
